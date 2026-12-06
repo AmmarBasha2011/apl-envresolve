@@ -1,0 +1,20 @@
+{
+  "name": "envresolve",
+  "package": "envresolve",
+  "version": "1.0.0",
+  "title": "مكتبة envresolve — مكتبة envresolve للغة APL للغة APL",
+  "description": "مكتبة envresolve للغة APL. كلمات عربية للغة APL تلف حزمة envresolve.",
+  "entry": "envresolve_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "envresolve"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "envresolve"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-envresolve"
+}
